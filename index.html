@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>RACK — Built for More | Strength, Performance & Personal Training</title>
+    <meta name="description" content="RACK is a performance fitness club for strength, conditioning and personal transformation. Explore the club, discover classes and coaching, and book a session." />
+    <meta name="theme-color" content="#050505" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RACK" />
+    <meta property="og:title" content="RACK — Built for More" />
+    <meta property="og:description" content="A new standard of strength, performance and personal transformation. Explore the club and book a session." />
+    <meta property="og:image" content="/media/poster.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="/media/poster.webp" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ExerciseGym",
+        "name": "RACK",
+        "slogan": "Built for more.",
+        "description": "Performance fitness club for strength training, conditioning, group classes and personal training."
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Loader: the bar is loaded plate by plate as the film downloads -->
+    <div class="loader" role="status" aria-live="polite">
+      <div class="loader__mark">
+        <svg class="loader__bar" viewBox="0 0 320 80" aria-hidden="true">
+          <rect class="loader__shaft" x="8" y="37" width="304" height="6" rx="1" />
+          <rect class="loader__collar" x="84" y="30" width="6" height="20" />
+          <rect class="loader__collar" x="230" y="30" width="6" height="20" />
+          <g class="loader__plates loader__plates--l">
+            <rect x="70" y="6" width="12" height="68" rx="2" />
+            <rect x="56" y="12" width="12" height="56" rx="2" />
+            <rect x="44" y="18" width="10" height="44" rx="2" />
+            <rect x="34" y="24" width="8" height="32" rx="2" />
+          </g>
+          <g class="loader__plates loader__plates--r">
+            <rect x="238" y="6" width="12" height="68" rx="2" />
+            <rect x="252" y="12" width="12" height="56" rx="2" />
+            <rect x="266" y="18" width="10" height="44" rx="2" />
+            <rect x="278" y="24" width="8" height="32" rx="2" />
+          </g>
+        </svg>
+        <p class="loader__word">RACK</p>
+      </div>
+      <p class="loader__text"><span>Loading the bar</span> <span class="loader__pct">0%</span></p>
+    </div>
+
+    <!-- The one continuous film behind every section -->
+    <div class="film" aria-hidden="true">
+      <div class="film__frame">
+        <video class="film__video" muted playsinline preload="metadata" poster="/media/poster.webp" disablepictureinpicture></video>
+      </div>
+      <div class="film__dim"></div>
+      <div class="film__vignette"></div>
+    </div>
+
+    <!-- Interactive targets inside the film -->
+    <div class="hotspots" aria-label="Points of interest in the club film">
+      <div class="hotspots__stage"></div>
+    </div>
+
+    <header class="nav">
+      <a class="nav__logo" href="#top" aria-label="RACK, back to top" data-cursor="link">
+        <svg class="logo-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M5 2h3v24H5zM20 2h3v24h-3zM2 11h24v3H2z" /><path d="M8 8h3v3H8zM17 8h3v3h-3z" /></svg>
+        <span class="logo-word">RACK</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__link" href="#about" data-cursor="link">About</a>
+        <a class="nav__link" href="#training" data-cursor="link">Training</a>
+        <a class="nav__link" href="#classes" data-cursor="link">Classes</a>
+        <a class="nav__link" href="#trainers" data-cursor="link">Trainers</a>
+        <a class="nav__link" href="#membership" data-cursor="link">Membership</a>
+      </nav>
+      <button type="button" class="btn btn--solid btn--sm nav__book" data-book data-cursor="book" data-cursor-label="Book">Book a session</button>
+      <button type="button" class="nav__menu" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-cursor="button">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <div id="menu" class="menu" hidden inert>
+      <div class="menu__bg"></div>
+      <div class="menu__inner">
+        <ul class="menu__list">
+          <li class="menu__item"><a href="#about" data-cursor="link">About</a></li>
+          <li class="menu__item"><a href="#training" data-cursor="link">Training</a></li>
+          <li class="menu__item"><a href="#classes" data-cursor="link">Classes</a></li>
+          <li class="menu__item"><a href="#facilities" data-cursor="link">Facilities</a></li>
+          <li class="menu__item"><a href="#trainers" data-cursor="link">Trainers</a></li>
+          <li class="menu__item"><a href="#membership" data-cursor="link">Membership</a></li>
+        </ul>
+        <div class="menu__aside">
+          <p class="menu__note">Strength, conditioning and coaching under one roof.</p>
+          <button type="button" class="btn btn--solid" data-book data-cursor="book" data-cursor-label="Book">Book a session</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Route rail: where the drone is in the club -->
+    <nav class="rail" aria-label="Club route">
+      <div class="rail__track"><span class="rail__fill"></span></div>
+      <ol class="rail__stops"></ol>
+      <p class="rail__time" aria-hidden="true">00:00</p>
+    </nav>
+
+    <main id="main" class="experience">
+      <!-- HERO ------------------------------------------------------------ -->
+      <section id="top" class="chapter hero" data-video="0,3.4" data-dim="0.3" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <h1 id="hero-title" class="hero__title">Built for more.</h1>
+          <div class="hero__lead">
+            <p>A new standard of strength, performance, and personal transformation.</p>
+          </div>
+          <div class="hero__ctas">
+            <a class="btn btn--glass" href="#about" data-cursor="button">Explore RACK</a>
+            <button type="button" class="btn btn--solid" data-book data-cursor="book" data-cursor-label="Book">Book a session</button>
+          </div>
+        </div>
+        <p class="hero__note glass">Scroll to move through the club. Tap the outlined equipment to learn more.</p>
+        <div class="hero__scroll" aria-hidden="true"><span></span></div>
+      </section>
+
+      <!-- ABOUT ----------------------------------------------------------- -->
+      <section id="about" class="chapter about" data-video="3.4,11" data-dim="0.55" aria-labelledby="about-title">
+        <div class="about__head" data-exit>
+          <h2 id="about-title" class="display about__title" data-split>More than a gym. A&nbsp;standard.</h2>
+        </div>
+        <div class="about__panel glass" data-depth="0.4">
+          <p class="about__lead">RACK is built for people who refuse to settle. A space designed to develop strength, sharpen discipline, and push human performance further.</p>
+          <p>Racks, platforms, a blacked-out conditioning room and a timber studio, all under one roof, all coached.</p>
+        </div>
+        <ul class="tenets" aria-label="What RACK stands for">
+          <li class="tenet"><span class="tenet__a">Strength</span> <span class="tenet__b">is built.</span></li>
+          <li class="tenet"><span class="tenet__a">Discipline</span> <span class="tenet__b">is earned.</span></li>
+          <li class="tenet"><span class="tenet__a">Progress</span> <span class="tenet__b">is intentional.</span></li>
+          <li class="tenet"><span class="tenet__a">Performance</span> <span class="tenet__b">is a lifestyle.</span></li>
+        </ul>
+      </section>
+
+      <!-- TRAINING + CLASSES ---------------------------------------------- -->
+      <section id="training" class="chapter training" data-video="11,33.5" data-dim="0.7" aria-labelledby="training-title">
+        <div class="training__intro" data-exit>
+          <h2 id="training-title" class="display" data-split>Training with intent.</h2>
+          <div class="training__copy">
+            <p>Every session at RACK has a plan, a coach and a reason. Pick the one that fits your goal, or let us build the plan with you.</p>
+            <dl class="stats">
+              <div><dt>Session formats</dt><dd><span data-count="8">8</span></dd></div>
+              <div><dt>Training zones</dt><dd><span data-count="6">6</span></dd></div>
+              <div><dt>Coaching roles</dt><dd><span data-count="4">4</span></dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div id="classes" class="showcase" aria-labelledby="classes-title">
+          <div class="showcase__stage">
+            <div class="showcase__head">
+              <h3 id="classes-title" class="showcase__title">Find your session</h3>
+              <div class="filters" role="group" aria-label="Filter sessions"></div>
+              <p class="showcase__count" aria-live="polite"></p>
+            </div>
+            <div class="showcase__viewport">
+              <ul class="showcase__track"></ul>
+            </div>
+            <div class="showcase__progress" aria-hidden="true"><span></span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FACILITIES -------------------------------------------------------- -->
+      <section id="facilities" class="chapter facilities" data-dim="0.18" aria-labelledby="facilities-title">
+        <div class="facilities__tour" data-video="33.5,61.2">
+          <div class="zone-card glass" aria-live="polite">
+            <h2 id="facilities-title" class="zone-card__kicker">Inside the club</h2>
+            <p class="zone-card__index"><span class="zone-card__n">01</span> / <span class="zone-card__total">10</span></p>
+            <h3 class="zone-card__name">Functional zone</h3>
+            <p class="zone-card__summary"></p>
+            <ul class="zone-card__features"></ul>
+            <button type="button" class="btn btn--glass btn--sm zone-card__open" data-cursor="button">Open zone</button>
+          </div>
+        </div>
+
+        <div class="gallery" data-video="61.2,63" aria-labelledby="gallery-title">
+          <div class="gallery__head">
+            <h3 id="gallery-title" class="display display--md" data-split>The floor, room by room.</h3>
+            <div class="gallery__controls">
+              <button type="button" class="round-btn" data-gallery="prev" aria-label="Previous zone" data-cursor="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+              <button type="button" class="round-btn" data-gallery="next" aria-label="Next zone" data-cursor="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+            </div>
+          </div>
+          <ul class="gallery__track" tabindex="0" aria-label="Facility gallery, scroll sideways"></ul>
+        </div>
+      </section>
+
+      <!-- PERSONAL TRAINING + COACHES ------------------------------------------ -->
+      <section id="trainers" class="chapter coaching" data-video="63,71.5" data-dim="0.72" aria-labelledby="coaching-title">
+        <div class="coaching__intro" data-exit>
+          <h2 id="coaching-title" class="display" data-split>One coach. One plan.</h2>
+          <div class="coaching__copy">
+            <p>Personal training at RACK starts with an assessment and ends with numbers that move. Your coach writes the program, runs the sessions and changes the plan when your body tells them to.</p>
+            <button type="button" class="btn btn--solid" data-book="personal" data-cursor="book" data-cursor-label="Book">Book personal training</button>
+          </div>
+        </div>
+        <h3 class="coaching__sub">The coaching team</h3>
+        <ul class="coaches"></ul>
+      </section>
+
+      <!-- MEMBERSHIP ------------------------------------------------------- -->
+      <section id="membership" class="chapter membership" data-video="71.5,76" data-dim="0.8" aria-labelledby="membership-title">
+        <div class="membership__head" data-exit>
+          <h2 id="membership-title" class="display" data-split>Choose your standard.</h2>
+          <p>Every membership starts with an intro session and a tour of the floor. Rates are shared during your intro.</p>
+        </div>
+        <ul class="plans"></ul>
+      </section>
+
+      <!-- BOOKING + FINAL CTA ----------------------------------------------- -->
+      <section id="book" class="chapter booking" data-video="76,80" data-dim="0.62" aria-labelledby="book-title">
+        <div class="booking__grid">
+          <div class="booking__intro">
+            <h2 id="book-title" class="display" data-split>Book a session.</h2>
+            <p>Choose a session, pick a time, and leave your details. The RACK team confirms every request by email.</p>
+          </div>
+          <div class="booking__panel glass glass--strong" data-booking-inline></div>
+        </div>
+        <div class="finale">
+          <p class="finale__title display">Your next level starts here.</p>
+          <p class="finale__sub">Show up. Put in the work. Build something stronger.</p>
+          <button type="button" class="btn btn--solid btn--lg" data-book="intro" data-cursor="book" data-cursor-label="Book">Book your first session</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <a class="footer__logo" href="#top" aria-label="RACK, back to top" data-cursor="link">
+          <svg class="logo-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M5 2h3v24H5zM20 2h3v24h-3zM2 11h24v3H2z" /><path d="M8 8h3v3H8zM17 8h3v3h-3z" /></svg>
+          <span class="logo-word">RACK</span>
+        </a>
+        <p class="footer__line">Built for more.</p>
+      </div>
+      <div class="footer__cols">
+        <nav aria-label="Footer">
+          <h2 class="footer__h">Explore</h2>
+          <ul>
+            <li><a href="#about" data-cursor="link">About</a></li>
+            <li><a href="#training" data-cursor="link">Training</a></li>
+            <li><a href="#facilities" data-cursor="link">Facilities</a></li>
+            <li><a href="#trainers" data-cursor="link">Trainers</a></li>
+            <li><a href="#membership" data-cursor="link">Membership</a></li>
+            <li><a href="#book" data-cursor="link">Book a session</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="footer__h">Classes</h2>
+          <ul class="footer__classes"></ul>
+        </div>
+        <div>
+          <h2 class="footer__h">Contact</h2>
+          <div class="footer__contact"></div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span class="footer__year">2026</span> RACK. All rights reserved.</p>
+        <button type="button" class="footer__top-btn" data-to-top data-cursor="link">Back to top</button>
+      </div>
+    </footer>
+
+    <noscript><p class="noscript">RACK works best with JavaScript enabled. Booking requests need JavaScript.</p></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
